@@ -8,3 +8,4 @@ OwnerShip
 * Solar search(WW, XR)
 * NO SQL (XR,WW)
 * Cognitive Analyze(Jimmy Roland)
+* Data Analyze
